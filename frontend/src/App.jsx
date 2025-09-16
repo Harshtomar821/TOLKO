@@ -144,7 +144,7 @@
 
 import { Navigate, Route, Routes } from "react-router-dom";
 import HomePage from "./pages/homePage.jsx";
-import SignUpPage from "./pages/SignUpPage.jsx";
+import SignUpPage from "./pages/signupPage.jsx";
 import LoginPage from "./pages/loginPage.jsx";
 import NotificationsPage from "./pages/notificationPage.jsx";
 import CallPage from "./pages/callPage.jsx";
