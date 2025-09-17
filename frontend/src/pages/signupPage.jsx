@@ -38,7 +38,7 @@ function SignupPage() {
           <div className="mb-4 flex items-center justify-center gap-2">
             <ShipWheel className="flex-shrink-0" color="green" size={48} />
             <span className="text-3xl font-bold font-mono bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary tracking-wider">
-              STREAMIFY
+              TOLKO
             </span>
           </div>
 
