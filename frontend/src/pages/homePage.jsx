@@ -77,7 +77,10 @@ const HomePage = () => {
   useEffect(() => {
     const outgoingIds = new Set(outgoingFriendReqs.map((req) => req.recipient?._id));
     setOutgoingRequestsIds(outgoingIds);
-  }, [outgoingFriendReqs]); 
+  }, [outgoingFriendReqs]);
+  
+
+
 
   return (
     <div className="p-4 sm:p-6 lg:p-8 min-h-screen bg-base-200">

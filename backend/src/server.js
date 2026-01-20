@@ -56,7 +56,7 @@ const startServer = async () => {
     });
   } catch (err) {
     console.error("❌ Failed to connect DB:", err.message);
-    process.exit(1);
+    process.exit(1);//poori process ko end karna bhi jaroori h 
   }
 };
 
