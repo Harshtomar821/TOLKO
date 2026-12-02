@@ -38,11 +38,20 @@ function OnboardingPage() {
     onboardingMutation({ ...formState, isonboarded: true }); // ⚡ lowercase match backend
   };
 
+  // const handleRandomAvatar = () => {
+  //   const idx = Math.floor(Math.random() * 100) + 1;
+  //   setFormState({ ...formState, profilePic: `https://avatar.iran.liara.run/public/${idx}.png` });
+  //   toast.success("Random profile picture generated!");
+  // };
+
   const handleRandomAvatar = () => {
-    const idx = Math.floor(Math.random() * 100) + 1;
-    setFormState({ ...formState, profilePic: `https://avatar.iran.liara.run/public/${idx}.png` });
-    toast.success("Random profile picture generated!");
-  };
+  const seed = Math.random().toString(36).substring(2, 10); // random string, har click pe naya
+  setFormState((prev) => ({
+    ...prev,
+    profilePic: `https://api.dicebear.com/9.x/avataaars/png?seed=${seed}&size=128`,
+  }));
+  toast.success("Random profile picture generated!");
+};
 
   return (
     <div className="flex items-center justify-center min-h-screen bg-base-100 p-4">

@@ -24,7 +24,11 @@ export async function signup(req, res) {
       return res.status(400).json({ message: "Email already exists" });
     }
 
-    const randomAvatar = `https://avatar.iran.liara.run/public/${Math.floor(Math.random() * 100) + 1}.png`;
+   // Purani line hata do:
+// const randomAvatar = `https://avatar.iran.liara.run/public/${Math.floor(Math.random() * 100) + 1}.png`;
+
+// Nayi line:
+const randomAvatar = `https://api.dicebear.com/9.x/avataaars/png?seed=${encodeURIComponent(email)}&size=128`;
 
     const newUser = await User.create({ username, email, password, profilePic: randomAvatar });
 
